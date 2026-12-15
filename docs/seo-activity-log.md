@@ -4,21 +4,27 @@ Master audit (Claude Doc): https://claude.ai/artifact/LeTx2tN6GvqpxNuFQDJYuX
 Search Console baseline (12 Oct - 12 Dec 2026, domain property rudrix.co.in): 41 clicks, 456 impressions, CTR 9%, avg position 13.8, 49 indexed / 4 not indexed.
 India 40 clicks / 310 impr; USA 0 / 49 (pos 28.6); UK 0 / 13 (pos 45.5); Australia 0 / 5 (pos 62.4).
 
-## Week 1 plan (16-22 Dec 2026)
+## Week 1 plan (16-22 Dec 2026), revised 15 Dec after keyword + backlink data
+
+Keyword map with real volume/KD is in the audit doc, section 4 "Keyword data and keyword-to-URL map". Use it for every on-page change. Do not invent volumes.
 
 | Day | Date | Tasks | Type |
 |---|---|---|---|
-| 1 | Wed 16 Dec | GSC: request indexing for /, /services/custom-software-development, /services/web-development, /services/saas-development, /services/mvp-development, /blog/how-long-does-it-take-to-build-an-mvp. URL-inspect the 4 non-indexed URLs and record why. Code: remove footer social links that point to "#" (Facebook, X, Instagram, Clutch, GoodFirms) until real profiles exist. | auto |
-| 2 | Thu 17 Dec | Upgrade /blog/how-long-does-it-take-to-build-an-mvp (GSC: 37 impr, pos ~58): sharper title/meta for "how long to build an MVP", clearer timeline section, visible FAQ, 2-3 internal links to /services/mvp-development and /services/saas-development. No invented stats or client claims. | auto |
-| 3 | Fri 18 Dec | Hide duplicated carousel/marquee copies from crawlers where not already aria-hidden (T6); re-check service pages for stray text (T2). Run Google Rich Results Test + PageSpeed Insights (mobile) on /, /services/saas-development, /services/custom-software-development; log scores. | auto |
-| 4 | Sat 19 Dec | Draft new page "White-label development for agencies" as a Claude Doc for Bhavya's approval. Not published. | needs approval |
-| 5 | Sun 20 Dec | Directory profile kit (Clutch, DesignRush, GoodFirms): company description, services, tech stack, portfolio links, all from real facts. Check Bing Webmaster Tools; if signed in, import from GSC. | needs Bhavya for sign-ups |
-| 6 | Mon 21 Dec | Draft "Next.js development" service page as a Claude Doc for approval. Internal-linking pass: each blog post links to its matching service page. | mixed |
-| 7 | Tue 22 Dec | Weekly report: GSC last 7 days vs baseline (clicks, impressions, position, countries, indexed pages), what shipped, what is blocked, Week 2 plan. | auto |
+| 1 | Wed 16 Dec | GSC: request indexing for /, /services/custom-software-development, /services/saas-development, /services/mvp-development, /blog/how-long-does-it-take-to-build-an-mvp. URL-inspect the 4 non-indexed URLs and record why. Code: remove footer social links that point to "#" (Facebook, X, Instagram, Clutch, GoodFirms). On-page: /services/custom-software-development target "custom software development company" (US 2,400, KD 12) + "custom software development services" + natural UK "bespoke software" and India wording: title, meta, H1/H2s, FAQ. | auto |
+| 2 | Thu 17 Dec | On-page: /services/mvp-development ("mvp development company", US 320, KD 0) and /services/saas-development ("saas development company", US 320 KD 5, IN 480). Refresh MVP blog post to also answer "mvp development cost" (US 170, KD 0) honestly, without invented prices; link to MVP service page. | auto |
+| 3 | Fri 18 Dec | On-page: /services/shopify-development ("shopify development company india", IN 480, KD 3) and /services/ux-audit ("ux audit services", US 140, KD 0). Hide duplicated carousel copies from crawlers (T6), stray text check (T2). Rich Results Test + PageSpeed (mobile) on /, /services/saas-development, /services/custom-software-development. | auto |
+| 4 | Sat 19 Dec | BACKLINKS START: build "Rudrix Backlink Tracker" (Claude Sheet) with 15-20 legitimate targets: Clutch, DesignRush, GoodFirms, Shopify Partners directory, topitfirms.co, trusteditfirms.com, businessfirms.co, mobileappdaily.com, enterpriseleague.com, offshore.dev, LinkedIn company page, Behance/Dribbble/Upwork/GitHub profile links. For each: check eligibility, free or paid, dofollow/nofollow, what is needed. Write the profile text (company description, services, stack, portfolio) once, from real facts only. Bhavya creates the accounts. Also draft "White-label development for agencies" page (Claude Doc, approval). | needs Bhavya for sign-ups |
+| 5 | Sun 20 Dec | Draft "Hire dedicated developers" page ("hire dedicated developers" US 880 KD 8, "offshore software development company" US 210 KD 4) and "CRM development" page (US 210 KD 5, IN 590 KD 7) as Claude Docs for approval. | needs approval |
+| 6 | Mon 21 Dec | Bing Webmaster Tools (import from GSC if Bhavya signed in). Internal-linking pass: each blog post links to its service page; service pages link to related services. Draft "React development" page ("hire react developers" IN 720 KD 0). Check backlink tracker: which profiles Bhavya created, verify links live. | mixed |
+| 7 | Tue 22 Dec | Weekly report: GSC last 7 days vs baseline, pages changed, backlinks live (verified only), what is blocked, Week 2 plan (approved new pages go live, guest-post outreach list). | auto |
 
 Known blocker: git push is blocked from Claude's environment. Claude commits locally; Bhavya pushes (VS Code Sync Changes or `git push origin main`). Vercel auto-deploys main.
 
 ## Log
+
+### 15 Dec 2026 (afternoon)
+- Keyword research done with DataForSEO (Google Ads volume + KD) for US/UK/AU/IN; map added to audit doc. Semrush connected but has no API units.
+- Backlinks: rudrix.co.in has no backlinks in DataForSEO index. themadbrains.com: 774 backlinks / 286 ref domains, mostly bookmarking/spam; only a few relevant directories worth checking.
 
 ### 15 Dec 2026
 - Audit doc created; Search Console baseline recorded.
