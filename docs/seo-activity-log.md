@@ -22,6 +22,17 @@ Known blocker: git push is blocked from Claude's environment. Claude commits loc
 
 ## Log
 
+### 15 Dec 2026 17:40 IST (scheduled run)
+Day 1 items (worked ahead of the 16 Dec date, as the plan allows):
+- DONE Code: footer social icons with href '#' (Facebook, X, Instagram, Clutch, GoodFirms) are now hidden; only LinkedIn, Upwork, Dribbble, Behance show. Entries stay in data/footer.js and reappear when a real URL is added. Files: components/FooterSocials.jsx, data/footer.js. Commit 8c2ffc4.
+- DONE On-page /services/custom-software-development: title "Custom Software Development Company & Services | Rudrix"; meta description uses "custom software development company" + "bespoke"; hero intro and capabilities intro use "custom software development company" / "services"; 2 new FAQs ("custom vs bespoke software", "India, US, UK and Australia clients", wording matches existing site FAQ). H1 kept as is (longer H1 would break the hero layout); FAQ H2 already reads "Questions about custom software development". File: data/services.js. Commit d06c089.
+- Build check passed (next build, font stubbed in build copy only). Verified in generated HTML: new title, meta, hero text, both FAQs (also in FAQPage JSON-LD), footer has 4 social links and 0 href="#".
+- Push: blocked from Claude's environment (403). Bhavya needs to push (VS Code Sync Changes).
+- DONE GSC URL Inspection of the 4 non-indexed URLs (report last update 11/12/2026): (1) http://rudrix.co.in/ = "Page with redirect", expected http to https, no action. (2) /sitemap.xml and (3) /sitemap.xml?v=1 = "Crawled - currently not indexed", these are XML files, not pages, no action. (4) /services/website-development = "Discovered - currently not indexed", inspection says "URL is unknown to Google", no referring sitemap detected yet (it is in sitemap.xml). Indexing requested.
+- DONE GSC Request indexing: /services/website-development, /, /services/saas-development, /services/mvp-development, /blog/how-long-does-it-take-to-build-an-mvp (all showed "Indexing requested"). All except website-development were already "URL is on Google / Page is indexed".
+- PENDING /services/custom-software-development is indexed; request indexing was held back until the new copy is live (after Bhavya pushes and Vercel deploys).
+- Next: request indexing for custom software page once deployed; then Day 2 (MVP + SaaS service pages, MVP blog cost section).
+
 ### 15 Dec 2026 (afternoon)
 - Keyword research done with DataForSEO (Google Ads volume + KD) for US/UK/AU/IN; map added to audit doc. Semrush connected but has no API units.
 - Backlinks: rudrix.co.in has no backlinks in DataForSEO index. themadbrains.com: 774 backlinks / 286 ref domains, mostly bookmarking/spam; only a few relevant directories worth checking.
