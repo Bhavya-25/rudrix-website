@@ -164,7 +164,7 @@ export default function ClientsSection() {
               <div className="relative"><Corners /><p className="border border-[#ff4a00] px-4 py-2.5 text-[12px] font-medium tracking-[0.2em] text-rudrix-strong sm:text-[13px]">{clients.eyebrow}</p></div>
             </motion.div>
             <motion.h2 id="clients-title" {...rise(0.08)} className="mt-6 text-[clamp(36px,5vw,64px)] font-normal leading-[1.03] tracking-[-0.03em] text-[#1d1d1d]">
-              {clients.title.map((l) => <span key={l} className="block">{l}</span>)}
+              {clients.title.map((l) => <span key={l} className="block">{l}{' '}</span>)}
             </motion.h2>
             <motion.p {...rise(0.16)} className="mt-5 max-w-[560px] text-[16px] leading-[1.55] text-[#5f5f5c] sm:text-[17px]">{clients.text}</motion.p>
           </div>

@@ -41,7 +41,7 @@ export default function ExpertiseSection() {
             </motion.div>
             <motion.h2 id="expertise-title" {...reveal(0.08)} className="mt-6 text-[clamp(38px,5vw,66px)] font-normal leading-[1.02] tracking-[-0.03em]">
               {expertise.title.map((l) => (
-                <span key={l} className="block">{l}</span>
+                <span key={l} className="block">{l}{' '}</span>
               ))}
             </motion.h2>
             <motion.p {...reveal(0.16)} className="mt-6 max-w-[520px] text-[16px] leading-[1.6] text-white/70 sm:text-[17px]">{expertise.text}</motion.p>

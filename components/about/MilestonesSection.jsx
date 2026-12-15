@@ -79,7 +79,7 @@ export default function MilestonesSection() {
 
             <motion.h2 id="milestones-title" {...fade(0.08)} className="mt-6 text-[clamp(32px,3.6vw,46px)] font-normal leading-[1.1] tracking-[-0.02em] text-[#1d1d1d]">
               {milestones.title.map((l) => (
-                <span key={l} className="block">{l}</span>
+                <span key={l} className="block">{l}{' '}</span>
               ))}
             </motion.h2>
 
@@ -107,7 +107,7 @@ export default function MilestonesSection() {
               <div className="absolute inset-x-0 bottom-0 flex flex-col items-start gap-4 p-5 sm:flex-row sm:items-end sm:justify-between sm:p-7">
                 <p className="max-w-[300px] text-[18px] leading-[1.35] text-white sm:text-[22px] xl:text-[24px]">
                   {milestones.quote.map((l) => (
-                    <span key={l} className="block">{l}</span>
+                    <span key={l} className="block">{l}{' '}</span>
                   ))}
                 </p>
                 <RollCta href={milestones.cta.href} label={milestones.cta.label} size="md" className="shrink-0" />

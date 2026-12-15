@@ -47,7 +47,7 @@ export default function ContactPageContent() {
           <div>
             <motion.div {...rise(0)}><Eyebrow>{h.eyebrow}</Eyebrow></motion.div>
             <h1 id="contact-title" className="about-title mt-6 text-[clamp(36px,4.7vw,66px)] font-extrabold leading-[1.0] tracking-[-0.04em] text-[#15181c]">
-              {h.title.map((l) => <span key={l} className="block">{l}</span>)}
+              {h.title.map((l) => <span key={l} className="block">{l}{' '}</span>)}
             </h1>
             <motion.p {...rise(0.15)} className="mt-6 max-w-[560px] text-[18px] leading-[1.6] text-[#5b6068]">{h.text}</motion.p>
             <motion.div {...rise(0.25)} className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3">
@@ -167,7 +167,7 @@ export default function ContactPageContent() {
         <div aria-hidden className="pointer-events-none absolute inset-0 opacity-[0.07] [background-image:linear-gradient(#fff_1px,transparent_1px),linear-gradient(90deg,#fff_1px,transparent_1px)] [background-size:64px_64px]" />
         <div className="relative mx-auto max-w-[1280px]">
           <motion.h2 id="ccta-title" {...rise(0)} className="text-[clamp(40px,7vw,104px)] font-normal leading-[0.98] tracking-[-0.045em]">
-            {contact.cta.heading.map((l) => <span key={l} className="block">{l}</span>)}
+            {contact.cta.heading.map((l) => <span key={l} className="block">{l}{' '}</span>)}
           </motion.h2>
           <motion.p {...rise(0.12)} className="mt-6 max-w-[520px] text-[18px] leading-[1.6] text-white/70">{contact.cta.text}</motion.p>
           <motion.div {...rise(0.2)} className="mt-10 flex flex-wrap items-center gap-x-8 gap-y-4">

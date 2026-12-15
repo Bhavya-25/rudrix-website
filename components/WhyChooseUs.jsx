@@ -54,7 +54,7 @@ export default function WhyChooseUs() {
           transition={{ duration: 0.8, delay: 0.1, ease }}
         >
           {whyUs.heading.map((l) => (
-            <span key={l} className="block">{l}</span>
+            <span key={l} className="block">{l}{' '}</span>
           ))}
         </motion.h2>
 

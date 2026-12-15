@@ -58,7 +58,7 @@ export default function NewsletterFooter() {
 
       <Reveal delay={0.1} as="h2" className="mt-6 text-[clamp(34px,9.6vw,48px)] font-medium leading-[1.02] tracking-[-0.04em] text-white md:text-[clamp(48px,6vw,72px)]">
         {footer.headline.map((l) => (
-          <span key={l} className="block">{l}</span>
+          <span key={l} className="block">{l}{' '}</span>
         ))}
       </Reveal>
 

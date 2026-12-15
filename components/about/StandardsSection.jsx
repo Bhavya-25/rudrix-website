@@ -39,7 +39,7 @@ export default function StandardsSection() {
 
         <motion.h2 id="standards-title" {...reveal(0.08)} className="mt-6 text-[clamp(36px,5vw,66px)] font-normal leading-[1.02] tracking-[-0.03em]">
           {standards.title.map((l) => (
-            <span key={l} className="block">{l}</span>
+            <span key={l} className="block">{l}{' '}</span>
           ))}
         </motion.h2>
 

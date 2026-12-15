@@ -76,7 +76,7 @@ export default function TrustArchitecture() {
             <p className="border border-[#ff5a1f] px-4 py-2.5 text-[12px] font-medium tracking-[0.2em] text-[#e04a10] sm:text-[13px]">{t.eyebrow}</p>
           </motion.div>
           <motion.h2 id="trust-title" {...rise(0.08)} className="mt-6 text-[clamp(32px,3.5vw,54px)] font-normal leading-[1.05] tracking-[-0.035em]">
-            {t.title.map((l, i) => <span key={l} className="block">{l}</span>)}
+            {t.title.map((l, i) => <span key={l} className="block">{l}{' '}</span>)}
           </motion.h2>
           <motion.p {...rise(0.16)} className="mt-6 max-w-[480px] text-[clamp(16px,1.3vw,19px)] leading-[1.7] text-[#686868]">{t.text}</motion.p>
           <motion.div {...rise(0.24)} className="mt-9">

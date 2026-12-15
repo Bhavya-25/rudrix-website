@@ -23,7 +23,7 @@ export default function CustomSoftwareHero({ data }) {
           <div className="lg:py-6">
             <motion.p {...rise(0)} className="flex items-center gap-3 text-[12px] font-semibold tracking-[0.22em] text-rudrix-strong sm:text-[13px]"><span aria-hidden className="h-px w-8 bg-rudrix-strong" />{h.eyebrow}</motion.p>
             <motion.h1 id="csh-title" {...rise(0.1)} className="mt-6 max-w-[680px] text-[clamp(38px,4.9vw,76px)] font-normal leading-[1.05] tracking-[-0.04em] text-ink">
-              {h.title.map((l) => <span key={l} className="block">{l}</span>)}
+              {h.title.map((l) => <span key={l} className="block">{l}{' '}</span>)}
             </motion.h1>
             <motion.p {...rise(0.2)} className="mt-7 max-w-[560px] text-[clamp(16px,1.35vw,19px)] leading-[1.65] text-slate2">{h.text}</motion.p>
             <motion.div {...rise(0.3)} className="mt-9 flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-4">

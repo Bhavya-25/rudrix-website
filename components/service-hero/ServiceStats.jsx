@@ -9,8 +9,8 @@ const ease = [0.22, 1, 0.36, 1];
 function Count({ value, reduce }) {
   const ref = useRef(null);
   const inView = useInView(ref, { once: true, margin: '0px 0px -10% 0px' });
-  // start at 0 on server AND client (a reduced-motion initial value caused a hydration mismatch); jump to the final value after mount
-  const [n, setN] = useState(0);
+  // start at the final value on server AND client (so crawlers and previews see real numbers, no hydration mismatch); the count-up runs from 0 on scroll-in
+  const [n, setN] = useState(value);
   useEffect(() => { if (reduce) setN(value); }, [reduce, value]);
   useEffect(() => {
     if (!inView || reduce) return undefined;

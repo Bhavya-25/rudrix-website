@@ -13,8 +13,8 @@ function CountUp({ value }) {
   const reduce = useReducedMotion();
   const m = value.match(/^(\d+)(.*)$/);
   const target = m ? Number(m[1]) : 0;
-  // start at 0 on server AND client (a reduced-motion initial value caused a hydration mismatch); jump to the final value after mount
-  const [n, setN] = useState(!m ? target : 0);
+  // start at the final value on server AND client (so crawlers and previews see real numbers, no hydration mismatch); the count-up runs from 0 on scroll-in
+  const [n, setN] = useState(target);
   useEffect(() => { if (reduce) setN(target); }, [reduce, target]);
   useEffect(() => {
     if (!inView || reduce || !m) return;

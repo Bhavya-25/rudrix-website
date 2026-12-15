@@ -1,5 +1,5 @@
 'use client';
-import { AnimatePresence, m as motion } from 'framer-motion';
+import { m as motion } from 'framer-motion';
 import { useReducedMotion } from '@/lib/useReducedMotion';
 
 const ease = [0.22, 1, 0.36, 1];
@@ -32,29 +32,22 @@ export default function FAQItem({ id, question, answer, open, onToggle }) {
           </span>
         </button>
       </h3>
-      <AnimatePresence initial={false}>
-        {open && (
-          <motion.div
-            id={`faq-panel-${id}`}
-            role="region"
-            aria-labelledby={`faq-btn-${id}`}
-            initial={{ height: 0, opacity: 0 }}
-            animate={{ height: 'auto', opacity: 1 }}
-            exit={{ height: 0, opacity: 0 }}
-            transition={{ duration: reduce ? 0.12 : 0.45, ease }}
-            className="overflow-hidden"
-          >
-            <motion.p
-              initial={{ y: reduce ? 0 : -4 }}
-              animate={{ y: 0 }}
-              transition={{ duration: 0.45, ease }}
-              className="max-w-[860px] px-5 pb-7 pr-[72px] text-[15px] leading-[1.65] text-[#666] md:px-7 md:pr-[88px] md:text-[16px]"
-            >
-              {answer}
-            </motion.p>
-          </motion.div>
-        )}
-      </AnimatePresence>
+      {/* the answer stays in the HTML (crawlers and FAQPage schema can read it); closed = collapsed and inert */}
+      <motion.div
+        id={`faq-panel-${id}`}
+        role="region"
+        aria-labelledby={`faq-btn-${id}`}
+        aria-hidden={!open}
+        inert={!open}
+        initial={false}
+        animate={{ height: open ? 'auto' : 0, opacity: open ? 1 : 0 }}
+        transition={{ duration: reduce ? 0.12 : 0.45, ease }}
+        className="overflow-hidden"
+      >
+        <p className="max-w-[860px] px-5 pb-7 pr-[72px] text-[15px] leading-[1.65] text-[#666] md:px-7 md:pr-[88px] md:text-[16px]">
+          {answer}
+        </p>
+      </motion.div>
     </li>
   );
 }

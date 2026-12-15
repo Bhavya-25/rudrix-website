@@ -48,7 +48,7 @@ export default function PortfolioCTA() {
           <div className="relative z-10 flex h-full flex-col justify-between gap-8 p-7 pr-7 sm:p-10 lg:w-[62%] lg:p-[clamp(32px,4.6vw,64px)]">
             <div>
               <h2 id="pcta-title" className="text-[clamp(32px,3.9vw,56px)] font-normal leading-[1.15] tracking-[-0.03em] text-white">
-                {c.title.map((l) => <span key={l} className="block">{l}</span>)}
+                {c.title.map((l) => <span key={l} className="block">{l}{' '}</span>)}
               </h2>
               <p className="mt-6 max-w-[520px] text-[clamp(15px,1.25vw,18px)] leading-[1.6] text-white/90">{c.text}</p>
             </div>

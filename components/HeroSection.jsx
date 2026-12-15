@@ -29,11 +29,11 @@ export default function HeroSection() {
                 <span
                   key={j}
                   className="hero-rise inline-block"
-                  style={{ marginRight: '0.25em', '--d': `${0.3 + i * 0.12 + j * 0.04}s` }}
+                  style={{ '--d': `${0.3 + i * 0.12 + j * 0.04}s` }}
                 >
                   {w}
                 </span>
-              ))}
+              )).flatMap((el, j, arr) => (j < arr.length - 1 ? [el, ' '] : [el]))}{' '}
             </span>
           ))}
         </h1>

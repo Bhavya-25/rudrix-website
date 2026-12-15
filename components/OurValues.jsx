@@ -82,7 +82,7 @@ export default function OurValues() {
         transition={{ duration: 0.9, ease }}
       >
         {values.heading.map((l) => (
-          <span key={l} className="inline-block first:mr-[0.25em] lg:block lg:first:mr-0">{l}</span>
+          <span key={l} className="inline-block first:mr-[0.25em] lg:block lg:first:mr-0">{l}{' '}</span>
         ))}
       </motion.h2>
       <motion.p
