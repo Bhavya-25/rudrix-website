@@ -124,7 +124,7 @@ export const services = [
     icon: 'Layers',
     short: 'From product idea to a working platform with accounts, billing and dashboards.',
     seoTitle: 'SaaS Development Company: From Idea to Working Product | Rudrix',
-    description: 'We help founders and businesses turn SaaS ideas into usable platforms: product discovery, UX, architecture, MVP, billing, APIs and ongoing improvements.',
+    description: 'Rudrix is a SaaS development company helping founders turn ideas into usable platforms: product discovery, UX, architecture, MVP, billing, APIs and improvements.',
     h1: 'SaaS development, from first idea to a product people can use',
     intro: ['We help founders and businesses turn product ideas into usable SaaS platforms. That means more than writing code. It means deciding what the product needs to do first, designing it so people understand it, and building it on a foundation that can grow.'],
     problem: {
@@ -160,6 +160,7 @@ export const services = [
     deliverables: 'Product scope · UX and UI design · Architecture · MVP or full build · Billing and integrations · Admin tools · Deployment · Ongoing improvements',
     faq: [
       { q: 'How much does it cost to build a SaaS platform?', a: 'It depends on the number of user roles, the complexity of the workflow, integrations and billing needs. A focused first version costs far less than a full platform. We will help you scope the first release to a range that works.' },
+      { q: 'What does a SaaS development company do?', a: 'A SaaS development company plans, designs and builds subscription software that customers use in the browser: accounts and roles, the core workflow, billing, admin tools, integrations and hosting. A good partner also helps you decide what the first release should include and keeps improving the product after launch.' },
       { q: 'Do you build multi-tenant SaaS?', a: 'Yes. We design for multiple customer accounts with separate data from the start, when your product needs it.' },
       { q: 'Can you take over a SaaS product that is already live?', a: 'Yes. We start with a review of the code, infrastructure and open issues, and then agree a plan.' },
       { q: 'Will I own the product?', a: 'Yes. The code and the product are yours.' },
@@ -343,8 +344,8 @@ export const services = [
     group: 'Software',
     icon: 'Cpu',
     short: 'The smallest useful version of your product, built so you can learn from real users.',
-    seoTitle: 'MVP Development for Startups: Your Right First Version | Rudrix',
-    description: "An MVP isn't a smaller version of everything. Rudrix helps you find the smallest useful product, build it and learn from real users.",
+    seoTitle: 'MVP Development Company for Startups | Rudrix',
+    description: "Rudrix is an MVP development company for startups. We help you find the smallest useful product, build it and learn from real users before you spend more.",
     h1: 'MVP development: build the smallest useful version of your product',
     intro: ["An MVP shouldn't mean building a smaller version of everything. It means identifying the smallest useful product that can answer the biggest business questions."],
     problem: {
@@ -386,6 +387,7 @@ export const services = [
       { q: 'Is an MVP just a prototype?', a: 'No. A prototype shows how something might work. An MVP is real software people can use.' },
       { q: 'Can we build on the MVP later?', a: 'Yes. That is the intent. We structure it so features can be added without a rewrite.' },
       { q: 'How much does an MVP cost?', a: 'It depends on the core journey and integrations. Because the scope is deliberately small, it is typically a fraction of a full product. We will give you a range after scoping.' },
+      { q: 'How long does it take to build an MVP?', a: 'There is no standard number of weeks. The timeline depends mostly on how many things the first version must do, how clear the core workflow is, and which integrations it needs. We plan in short milestones so you see something working early.' },
     ],
     cta: { heading: "Let's scope your MVP", label: 'Start a Conversation' },
     related: ['saas-development', 'ui-ux-design', 'mobile-app-development'],

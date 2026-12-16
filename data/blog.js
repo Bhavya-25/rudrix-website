@@ -199,12 +199,16 @@ export const blogPosts = [
       'Write down the one job the product must do, then list everything else and move it to a later version. Agree a short first milestone that shows something working, review it, and adjust. Planning in short steps beats promising one large date.',
       { h: 'Ways MVPs run long' },
       'Adding "just one more feature" before launch, building custom versions of things that a ready-made service already does well, and polishing details before anyone has used the product.',
-      'If you want an honest estimate for your own idea, tell us the problem and the core workflow. We will say what a sensible first version looks like and what would change the timeline. For a related read, see how to scope an MVP without wasting budget.',
+      { h: 'What affects MVP development cost' },
+      'Cost follows the same drivers as time. The number of features, the number of user roles, integrations such as payments or third-party data, and whether you need web, mobile or both all change the size of the work. A narrow first version that does one job well costs a fraction of a full product.',
+      'Ask any partner for an estimate based on your actual scope, broken into milestones, rather than a single headline number. That way you can see what each part costs and cut or delay what is not needed yet.',
+      'If you want an honest estimate for your own idea, tell us the problem and the core workflow. We will say what a sensible first version looks like and what would change the timeline and the cost. For a related read, see how to scope an MVP without wasting budget.',
     ],
     faq: [
       { q: 'Is there a typical MVP duration?', a: 'There is no reliable standard, because scope varies so much. A clearly defined, narrow first version can be planned and delivered in short steps, and the estimate should come from your actual scope.' },
       { q: 'Can an MVP be launched in stages?', a: 'Yes, and it often should be: a small first release to a few users, then improvements based on what they actually do.' },
       { q: 'What should I cut first?', a: 'Anything that is not needed for a user to complete the one core job: extra roles, advanced reports, settings and visual polish can wait.' },
+      { q: 'How much does MVP development cost?', a: 'It depends on scope: features, user roles, integrations and platforms. A focused first version costs much less than a full product. A trustworthy estimate comes from your real scope, split into milestones.' },
     ],
   },
   {
