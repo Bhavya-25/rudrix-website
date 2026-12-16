@@ -36,6 +36,15 @@ Week 1 Day 7 (weekly GSC report) waits for 22 Dec, when 7 days of data exist. Bl
 
 ## Log
 
+### 16 Dec 2026 12:50 IST (chat loop)
+- DONE Week 2 Day 13: 2 dev.to articles drafted in a Claude Doc: https://claude.ai/artifact/1z8WW7y1EaQ15xqyjkupAg
+  - Article 1 (original): "Three SEO bugs our React animations caused, and how we fixed them" (from the real fixes in commit 606fb4c and the 16 Dec PageSpeed scores). Links to /services/web-development.
+  - Article 2: cross-post of /blog/scope-an-mvp-without-wasting-budget with canonical URL set to the Rudrix post. Links to /services/mvp-development.
+- WAITING FOR BHAVYA: create a dev.to account in the Rudrix name and post both; send the links so they can be verified in the Live backlinks tab.
+- No page drafts approved yet, so nothing to publish.
+- Week 2 status: Days 8-10, 12, 13 done; Day 11 waits for Firecrawl credits; Day 14 waits for 22 Dec. Next: write Week 3 plan.
+- Answered Bhavya 12:37: the only live backlink is Behance profile -> https://rudrix.co.in/ (existing profile, verified, not created by Claude).
+
 ### 16 Dec 2026 12:40 IST (chat loop)
 - DONE Week 2 Day 12: GSC pages report, last 28 days. Top: / 22 clicks, 141 impressions, CTR 15.6%, pos 2.1; /services 1/16; /about 0/27 pos 6.2; /testimonials 0/15; /blog 0/14 pos 8.3; /contact 0/11; /services/custom-software-development 0/6 pos 6.8; /services/ux-audit 0/6 pos 54.5.
   - The only named query for /about and /blog is "rudrix" (1 and 7 impressions); the rest is anonymised. Data too thin to justify title/meta rewrites: NO CHANGE. Re-check on 22 Dec.
