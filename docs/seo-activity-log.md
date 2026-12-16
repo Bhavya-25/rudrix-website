@@ -36,6 +36,11 @@ Week 1 Day 7 (weekly GSC report) waits for 22 Dec, when 7 days of data exist. Bl
 
 ## Log
 
+### 16 Dec 2026 12:25 IST (chat loop)
+- DONE Week 2 Day 8: blog post "What a UX audit covers and when you need one" (/blog/what-a-ux-audit-covers, service ui-ux-design). Commit e1ef900, deploy dpl_BDg86AprwPHfaAP2jHPLgUzYKYtS READY. Live check PASS (H1, 4 sections, 4 FAQs, Related service link to /services/ui-ux-design). Build 60/60.
+- GSC: URL was unknown to Google; Request indexing done (added to priority crawl queue).
+- Next: Day 9, native vs hybrid vs web app blog post.
+
 ### 16 Dec 2026 12:20 IST (chat loop)
 - DONE Day 7 planning part: Week 2 plan written (above). Week 1 Day 7 weekly report WAITING for 22 Dec data.
 - Next: Week 2 Day 8, UX audit blog post.
