@@ -36,6 +36,12 @@ Week 1 Day 7 (weekly GSC report) waits for 22 Dec, when 7 days of data exist. Bl
 
 ## Log
 
+### 16 Dec 2026 12:35 IST (chat loop)
+- DONE Week 2 Day 10: blog post "What software maintenance and support includes" (/blog/what-software-maintenance-and-support-includes, service software-maintenance-and-support). Commit bf0fc3b, deploy dpl_C3DN6UPNDbAvFG4cVSBnJ8zDE9vF READY. Live check PASS (H1, Related service link). Build 62/62.
+- GSC: URL unknown to Google; Request indexing done.
+- Blog content gaps from Day 6 now all covered (UI/UX, mobile, maintenance).
+- Day 11 (tracker traffic + "Check first" research) WAITING for Firecrawl credits (about 09:20 UTC). Next: Day 12, GSC low-CTR pages.
+
 ### 16 Dec 2026 12:30 IST (chat loop)
 - DONE Week 2 Day 9: blog post "Native, hybrid or web app: how to choose" (/blog/native-hybrid-or-web-app, service mobile-app-development). Commit f1dc2c4, deploy dpl_HMLNvuAYvkoZvTi7hinHDwZYpLgS READY. Live check PASS (H1, 5 sections, 4 FAQs, Related service link). Build 61/61.
 - GSC: URL unknown to Google; Request indexing done (page shows "Indexing requested").
