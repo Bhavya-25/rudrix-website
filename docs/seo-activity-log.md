@@ -22,6 +22,12 @@ Known blocker: git push is blocked from Claude's environment. Claude commits loc
 
 ## Log
 
+### 16 Dec 2026 12:10 IST (chat loop)
+- DONE Day 5: "Hire dedicated developers" (/services/hire-dedicated-developers, US 880 KD 8) and "CRM development" (/services/crm-development, India 590 KD 7) drafted in one Claude Doc: https://claude.ai/artifact/LiwhYpg5YvHR2kyGw3qMQz
+  - Based on site facts: Dedicated Product Team model (data/ourProcess.js), "Dedicated Developers" inquiry option, BrokerPad as CRM proof, $25/hour, $1,000 minimum.
+- WAITING FOR BHAVYA: 6 questions in that doc, plus OK for the new services menu items (UI change). Not published.
+- Next: Day 6 (Bing Webmaster Tools, internal-linking pass in text, React development page draft, check live backlinks).
+
 ### 16 Dec 2026 12:00 IST (chat loop)
 - DONE Day 4 part 2: white-label development page drafted as a Claude Doc for approval: https://claude.ai/artifact/EkYdrazRgN8ifu4Lr6c2pC
   - URL /services/white-label-development, title, meta, H1, copy, 4 FAQs, schema plan. Keyword: white label web development (US 140, KD 0).
