@@ -22,6 +22,13 @@ Known blocker: git push is blocked from Claude's environment. Claude commits loc
 
 ## Log
 
+### 16 Dec 2026 12:00 IST (chat loop)
+- DONE Day 4 part 2: white-label development page drafted as a Claude Doc for approval: https://claude.ai/artifact/EkYdrazRgN8ifu4Lr6c2pC
+  - URL /services/white-label-development, title, meta, H1, copy, 4 FAQs, schema plan. Keyword: white label web development (US 140, KD 0).
+- WAITING FOR BHAVYA: 6 questions in the doc (branding on demos, NDA, call hours, credit, prices on site, OK to publish). Not published.
+- Day 4 complete (all done or waiting). Next: Day 5, "Hire dedicated developers" page draft.
+- Note: "Check first" tracker research and traffic column wait for Firecrawl credits (refresh in about 3 hours).
+
 ### 16 Dec 2026 12:05 IST (Bhavya's request)
 - DONE: competitor backlink research. 8 similar agencies checked (themadbrains.com, procreator.design, onething.design, ozrit.com, mindinventory.com, radixweb.com, hiddenbrains.com, thefrontendcompany.com) with DataForSEO referring domains; candidates checked with Moz DA/PA/spam score. Rule from Bhavya: spam score 0-5, good DA, similar-service sites, include The Mad Brains.
 - Result in tracker tab "Competitor link sources": 19 targets kept (Clutch DA 71, DesignRush 58, GoodFirms 55, Sortlist 48, TechBehemoths 37, ...), 10 rejected (Top IT Firms DA 7, Trusted IT Firms DA 6, spam 6-41% sites). The Mad Brains' own links are mostly bookmarking spam: not copied.
