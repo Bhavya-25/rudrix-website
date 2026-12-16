@@ -22,6 +22,15 @@ Known blocker: git push is blocked from Claude's environment. Claude commits loc
 
 ## Log
 
+### 16 Dec 2026 12:15 IST (chat loop)
+- DONE Day 6 internal-linking pass (text only): every blog post already links to its service page ("Related service" box) and service pages list their posts. Gaps found:
+  - No blog posts yet for UI/UX design, mobile app development, software maintenance (topics for Week 2).
+  - "how-long-does-it-take-to-build-an-mvp" mentions "how to scope an MVP without wasting budget" as plain text; making it a link needs inline-link support in the blog renderer (UI change, WAITING FOR BHAVYA).
+- DONE Day 6: React development page drafted (/services/react-development, "hire react developers" India 720 KD 0): https://claude.ai/artifact/6wP9Know5qwjAWhTNqLuyM. 4 questions for Bhavya. Not published.
+- WAITING FOR BHAVYA: Bing Webmaster Tools. Steps: open bing.com/webmasters, sign in with the Google account that owns Search Console, choose "Import from Google Search Console", pick rudrix.co.in, allow access. Claude does not create accounts or grant access.
+- Backlinks live check: nothing to check yet (no directory profiles created).
+- Next: Day 7 (Week 2 plan now; the GSC weekly comparison runs on 22 Dec when a full week of data exists).
+
 ### 16 Dec 2026 12:10 IST (chat loop)
 - DONE Day 5: "Hire dedicated developers" (/services/hire-dedicated-developers, US 880 KD 8) and "CRM development" (/services/crm-development, India 590 KD 7) drafted in one Claude Doc: https://claude.ai/artifact/LiwhYpg5YvHR2kyGw3qMQz
   - Based on site facts: Dedicated Product Team model (data/ourProcess.js), "Dedicated Developers" inquiry option, BrokerPad as CRM proof, $25/hour, $1,000 minimum.
