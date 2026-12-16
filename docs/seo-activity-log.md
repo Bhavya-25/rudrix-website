@@ -22,6 +22,13 @@ Known blocker: git push is blocked from Claude's environment. Claude commits loc
 
 ## Log
 
+### 16 Dec 2026 12:10 IST (chat loop)
+- DONE Day 4 part 1: "Rudrix backlink tracker" Claude Sheet created: https://claude.ai/artifact/Xv8dLWK9kAtibLzCjVR9o3
+  - Tab "Backlinks": 19 legitimate targets (Clutch, GoodFirms, DesignRush, TechBehemoths, Trusted IT Firms, Top IT Firms, BusinessFirms, TopDevelopers, MobileAppDaily, Enterprise League, Shopify Partner Directory, Next.js/Vercel showcase, LinkedIn page, GitHub org, Crunchbase, Upwork/Dribbble/Behance profile links, guest posts) with status, cost, needs, owner.
+  - Tab "Profile kit": company description (short + long), services, stack, portfolio, contact; Founded, team size, min project size and rate left for Bhavya.
+- WAITING FOR BHAVYA: sign-ups on the directories (Claude does not create accounts); fill the 4 blank profile-kit fields.
+- Next: Day 4 part 2: white-label development page draft (Claude Doc, for approval). Then "Check first" rows in the tracker (eligibility/cost research).
+
 ### 16 Dec 2026 12:00 IST (chat loop)
 - DONE Day 3 on-page (commit 7290a8a, verified live):
   - /services/shopify-development: title "Shopify Development Company: Custom Stores and Themes | Rudrix", meta "Rudrix is a Shopify development company..." (shopify development company india, IN 480, KD 3), new FAQ on India/abroad stores.
