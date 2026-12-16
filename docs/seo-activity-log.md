@@ -22,6 +22,15 @@ Known blocker: git push is blocked from Claude's environment. Claude commits loc
 
 ## Log
 
+### 16 Dec 2026 12:00 IST (chat loop)
+- DONE Day 3 on-page (commit 7290a8a, verified live):
+  - /services/shopify-development: title "Shopify Development Company: Custom Stores and Themes | Rudrix", meta "Rudrix is a Shopify development company..." (shopify development company india, IN 480, KD 3), new FAQ on India/abroad stores.
+  - /services/ux-audit: title "UX Audit Services for Websites and Products | Rudrix", meta, new FAQ "What is included in your UX audit services?" (US 140, KD 0).
+- DONE Rich Results Test /services/saas-development: 2 valid items (Breadcrumbs, Organisation), crawled OK. (FAQ rich results are no longer shown by Google for most sites; FAQPage schema stays valid.)
+- DONE PageSpeed Insights mobile, homepage (Lighthouse 13.8, 16 Dec 11:41): Performance 96, Accessibility 97, Best Practices 100, SEO 100. FCP 1.1 s, LCP 1.1 s, TBT 130 ms, CLS 0, Speed Index 4.3 s. No field (CrUX) data yet. Top opportunities: image delivery (~256 KiB), unused JS (~123 KiB), render-blocking (~100 ms). Image work only without visual change; logged for later.
+- T2/T6 checked: repeated marquee copies are already aria-hidden on the live SaaS page; "UIAPIDATA" is the text of an aria-hidden graphic, not stray copy. Hiding anything more would touch UI, so no change (standing rule).
+- Day 3 complete. Next: Day 4 (backlink tracker + profile kit; white-label page draft as a Claude Doc for approval).
+
 ### 16 Dec 2026 11:45 IST (chat loop)
 - DONE Footer icons restored on Bhavya's request (revert of ea7f342, commit 58ba69c); all 9 icons verified live. Standing rule added: no UI changes without approval (commit 8858c33).
 - DONE Day 2 on-page (commit 33becbc, deploy dpl_24qqkYyDsebQr8EEaXdtdtSMKZ5p READY, verified live):
