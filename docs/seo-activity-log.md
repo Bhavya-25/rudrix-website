@@ -20,7 +20,25 @@ Keyword map with real volume/KD is in the audit doc, section 4 "Keyword data and
 
 Known blocker: git push is blocked from Claude's environment. Claude commits locally; Bhavya pushes (VS Code Sync Changes or `git push origin main`). Vercel auto-deploys main.
 
+## Week 2 plan (written 16 Dec 2026 after Week 1 items were done or waiting)
+
+Week 1 Day 7 (weekly GSC report) waits for 22 Dec, when 7 days of data exist. Blog posts use only real facts and the existing blog layout (no UI change).
+
+| Day | Tasks | Type |
+|---|---|---|
+| 8 | Blog post for the UI/UX gap: "What a UX audit covers and when you need one", linked to /services/ux-audit via its service field (ui-ux-design). | auto |
+| 9 | Blog post for the mobile gap: "Native, hybrid or web app: how to choose", service field mobile-app-development. | auto |
+| 10 | Blog post for the maintenance gap: "What software maintenance and support includes", service field software-maintenance-and-support. | auto |
+| 11 | Backlink tracker: fill the traffic column (Similarweb) and research the "Check first" rows (eligibility, free or paid). Needs Firecrawl credits. | auto |
+| 12 | GSC: pages with impressions but low CTR (last 28 days); rewrite their titles/meta if the query data supports it. Check indexing of all blog posts and request indexing for new ones. | auto |
+| 13 | Draft 2 original articles for dev.to (Bhavya posts them): a Next.js performance write-up based on rudrix.co.in's PageSpeed results, and an MVP scoping guide. Publish any page drafts Bhavya approved. | mixed |
+| 14 | 22 Dec weekly report (Week 1 Day 7) and Week 3 plan. | auto |
+
 ## Log
+
+### 16 Dec 2026 12:20 IST (chat loop)
+- DONE Day 7 planning part: Week 2 plan written (above). Week 1 Day 7 weekly report WAITING for 22 Dec data.
+- Next: Week 2 Day 8, UX audit blog post.
 
 ### 16 Dec 2026 12:15 IST (chat loop)
 - DONE Day 6 internal-linking pass (text only): every blog post already links to its service page ("Related service" box) and service pages list their posts. Gaps found:
