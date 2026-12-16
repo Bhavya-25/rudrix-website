@@ -22,6 +22,12 @@ Known blocker: git push is blocked from Claude's environment. Claude commits loc
 
 ## Log
 
+### 16 Dec 2026 12:05 IST (Bhavya's request)
+- DONE: competitor backlink research. 8 similar agencies checked (themadbrains.com, procreator.design, onething.design, ozrit.com, mindinventory.com, radixweb.com, hiddenbrains.com, thefrontendcompany.com) with DataForSEO referring domains; candidates checked with Moz DA/PA/spam score. Rule from Bhavya: spam score 0-5, good DA, similar-service sites, include The Mad Brains.
+- Result in tracker tab "Competitor link sources": 19 targets kept (Clutch DA 71, DesignRush 58, GoodFirms 55, Sortlist 48, TechBehemoths 37, ...), 10 rejected (Top IT Firms DA 7, Trusted IT Firms DA 6, spam 6-41% sites). The Mad Brains' own links are mostly bookmarking spam: not copied.
+- PENDING: monthly traffic column (Similarweb lookup refused, Firecrawl credits out; refresh in about 3 hours).
+- Profile kit filled by Bhavya: founded 2022, 10 members, min project $1,000, $25/hour.
+
 ### 16 Dec 2026 12:10 IST (chat loop)
 - DONE Day 4 part 1: "Rudrix backlink tracker" Claude Sheet created: https://claude.ai/artifact/Xv8dLWK9kAtibLzCjVR9o3
   - Tab "Backlinks": 19 legitimate targets (Clutch, GoodFirms, DesignRush, TechBehemoths, Trusted IT Firms, Top IT Firms, BusinessFirms, TopDevelopers, MobileAppDaily, Enterprise League, Shopify Partner Directory, Next.js/Vercel showcase, LinkedIn page, GitHub org, Crunchbase, Upwork/Dribbble/Behance profile links, guest posts) with status, cost, needs, owner.
