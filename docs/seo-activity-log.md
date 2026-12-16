@@ -22,6 +22,16 @@ Known blocker: git push is blocked from Claude's environment. Claude commits loc
 
 ## Log
 
+### 16 Dec 2026 11:45 IST (chat loop)
+- DONE Footer icons restored on Bhavya's request (revert of ea7f342, commit 58ba69c); all 9 icons verified live. Standing rule added: no UI changes without approval (commit 8858c33).
+- DONE Day 2 on-page (commit 33becbc, deploy dpl_24qqkYyDsebQr8EEaXdtdtSMKZ5p READY, verified live):
+  - /services/mvp-development: title "MVP Development Company for Startups | Rudrix" (mvp development company, US 320, KD 0), meta names "MVP development company for startups", new FAQ "How long does it take to build an MVP?".
+  - /services/saas-development: meta starts "Rudrix is a SaaS development company" (US 320 KD 5, IN 480 KD 22), new FAQ "What does a SaaS development company do?".
+  - /blog/how-long-does-it-take-to-build-an-mvp: new section "What affects MVP development cost" + FAQ "How much does MVP development cost?" (mvp development cost, US 170, KD 0). No prices or invented numbers.
+- GSC (domain property, 3 months to ~11 Dec): 45 clicks, 49 indexed, 4 not indexed (same 4 as yesterday).
+- Indexing request for these 3 URLs skipped: all indexed, requested yesterday; Google will recrawl.
+- Day 2 complete. Next: Day 3 (Shopify + UX audit on-page, T2/T6 crawler checks without UI change, Rich Results + PageSpeed).
+
 ### 15 Dec 2026 17:40 IST (scheduled run)
 Day 1 items (worked ahead of the 16 Dec date, as the plan allows):
 - DONE Code: footer social icons with href '#' (Facebook, X, Instagram, Clutch, GoodFirms) are now hidden; only LinkedIn, Upwork, Dribbble, Behance show. Entries stay in data/footer.js and reappear when a real URL is added. Files: components/FooterSocials.jsx, data/footer.js. Commit ea7f342.
