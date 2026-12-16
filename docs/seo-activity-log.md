@@ -40,3 +40,6 @@ Day 1 items (worked ahead of the 16 Dec date, as the plan allows):
 ### 15 Dec 2026
 - Audit doc created; Search Console baseline recorded.
 - Fixed in commit 606fb4c (deployed, dpl_J9xwRe6y4EKvoSEMY4kQjD3dUFWu, verified live): stat counters show real numbers in HTML, FAQ answers in HTML, homepage H1 spacing, split-heading spacing.
+
+## Standing rules from Bhavya
+- 16 Dec 2026: Never remove or change icons, buttons, links, navigation or any visible UI element without Bhavya's approval. If a button/icon has a matching real page, point it there; otherwise leave it as it is and ask him. (Footer icons restored after ea7f342 hid them.)
