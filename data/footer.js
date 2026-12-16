@@ -42,7 +42,7 @@ export const footer = {
     ] },
   ],
   contact: ['Working with clients worldwide', site.email],
-  // Social buttons (icon files in /public/social). href '#' = placeholder: hidden in the footer until replaced with the real Rudrix profile URL.
+  // Social buttons (icon files in /public/social). href '#' = placeholder: replace with the real Rudrix profile URL.
   socials: [
     { id: 'facebook', label: 'Facebook', href: '#' },
     { id: 'x', label: 'X', href: '#' },
