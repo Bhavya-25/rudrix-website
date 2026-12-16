@@ -34,7 +34,24 @@ Week 1 Day 7 (weekly GSC report) waits for 22 Dec, when 7 days of data exist. Bl
 | 13 | Draft 2 original articles for dev.to (Bhavya posts them): a Next.js performance write-up based on rudrix.co.in's PageSpeed results, and an MVP scoping guide. Publish any page drafts Bhavya approved. | mixed |
 | 14 | 22 Dec weekly report (Week 1 Day 7) and Week 3 plan. | auto |
 
+## Week 3 plan (written 16 Dec 2026; Week 2 items done or waiting)
+
+Blog posts support the money keywords from the audit keyword map while the matching new service pages wait for approval. Real facts only, existing layout.
+
+| Day | Tasks | Type |
+|---|---|---|
+| 15 | Blog post: "How to hire dedicated developers: what to check first" (supports "hire dedicated developers", US 880 KD 8), service custom-software-development. | auto |
+| 16 | Blog post: "Custom CRM or off-the-shelf CRM: how to decide" (supports "crm development company", IN 590 KD 7), service custom-software-development. | auto |
+| 17 | Blog post: "What affects the cost of a Shopify store build" (supports "shopify development company india", IN 480 KD 3), service ecommerce-development. No invented prices. | auto |
+| 18 | Schema check: Rich Results Test on 2 new blog posts (BlogPosting, FAQPage, Breadcrumbs) and the homepage; fix any errors in data, not UI. | auto |
+| 19 | Live backlinks daily check; backlink tracker research (needs Firecrawl credits). | auto |
+| 20 | Publish any page drafts Bhavya approved; otherwise refresh one older blog post with a short FAQ (custom-software-vs-off-the-shelf or signs-your-business-outgrew-spreadsheets). | mixed |
+| 21 | 29 Dec weekly report and Week 4 plan. | auto |
+
 ## Log
+
+### 16 Dec 2026 12:55 IST (chat loop)
+- DONE: Week 3 plan written (above). Next: Day 15 dedicated developers blog post.
 
 ### 16 Dec 2026 12:50 IST (chat loop)
 - DONE Week 2 Day 13: 2 dev.to articles drafted in a Claude Doc: https://claude.ai/artifact/1z8WW7y1EaQ15xqyjkupAg
