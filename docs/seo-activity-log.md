@@ -36,6 +36,13 @@ Week 1 Day 7 (weekly GSC report) waits for 22 Dec, when 7 days of data exist. Bl
 
 ## Log
 
+### 16 Dec 2026 12:40 IST (chat loop)
+- DONE Week 2 Day 12: GSC pages report, last 28 days. Top: / 22 clicks, 141 impressions, CTR 15.6%, pos 2.1; /services 1/16; /about 0/27 pos 6.2; /testimonials 0/15; /blog 0/14 pos 8.3; /contact 0/11; /services/custom-software-development 0/6 pos 6.8; /services/ux-audit 0/6 pos 54.5.
+  - The only named query for /about and /blog is "rudrix" (1 and 7 impressions); the rest is anonymised. Data too thin to justify title/meta rewrites: NO CHANGE. Re-check on 22 Dec.
+  - Indexing report (Google last updated 11 Dec): unchanged, 1 page with redirect, 2 crawled not indexed, 1 discovered not indexed. Today's 3 new posts requested for indexing.
+- DONE (Bhavya's request 12:31): new "Live backlinks" tab in the tracker. Verified 16 Dec: Behance links to rudrix.co.in (rel="ugc", DA 92, spam 1%) = 1 live backlink. Dribbble: no link. Upwork: automated check blocked (403). LinkedIn: left to Bhavya.
+- Next: Day 13, dev.to article drafts.
+
 ### 16 Dec 2026 12:35 IST (chat loop)
 - DONE Week 2 Day 10: blog post "What software maintenance and support includes" (/blog/what-software-maintenance-and-support-includes, service software-maintenance-and-support). Commit bf0fc3b, deploy dpl_C3DN6UPNDbAvFG4cVSBnJ8zDE9vF READY. Live check PASS (H1, Related service link). Build 62/62.
 - GSC: URL unknown to Google; Request indexing done.
