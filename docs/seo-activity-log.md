@@ -50,6 +50,24 @@ Blog posts support the money keywords from the audit keyword map while the match
 
 ## Log
 
+### 21 Dec 2026 16:15 IST (chat loop)
+- DONE Day 11 leftover: Similarweb Nov 2026 visits filled for all 19 sites in tab "Competitor link sources" (Sheet revision 18). Biggest: behance.net 30.8M, dev.to 4.3M, crunchbase.com 2.4M, clutch.co 1.0M, designrush.com 371k, goodfirms.co 355k, sortlist.com 286k, techbehemoths.com 198k. Weak: topsoftwarecompanies.co 2.4k, c2creview.co 1.8k (lower priority).
+- DONE Day 21 (early): weekly report, covers 16-21 Dec (no work ran 17-21 Dec because the loop reminder arrived 5 days late).
+  - Published: 3 new blogs (dedicated developers, custom CRM, Shopify store cost) plus an FAQ on the website redesign post. Blog count is 17.
+  - Technical: schema date and author fix on all blogs; Rich Results Test valid on the homepage and 2 blog posts, 0 errors. Deploys all READY.
+  - Search Console 21 Dec: 46 total clicks, 52 indexed pages, 4 not indexed. Indexing requested for the CRM and Shopify cost posts.
+  - Backlinks: still 1 verified live (Behance). Directory profiles wait for Bhavya.
+  - Keywords: Keywords tab has US, UK, AU, IN rows with volume and difficulty.
+- WEEK 4 PLAN (22-28 Dec), all SEO-level or new pages that do not change existing UI:
+  - Day 22: weekly report check, GSC clicks and indexing check, request indexing for the redesign post if needed.
+  - Day 23: new blog "How much does a mobile app cost to build" targeting "mobile app development company" (India KD 9, 14,800 searches). No prices, only cost factors.
+  - Day 24: new blog "How to choose a web design agency" targeting "web design agency" and "website design company" (US 12,100 searches, KD 16 and 36).
+  - Day 25: UK and Australia keyword difficulty check; add rows to the Keywords tab.
+  - Day 26: add FAQ to older posts that have none (custom-software-vs-off-the-shelf, signs-your-business-outgrew-spreadsheets).
+  - Day 27: live backlinks recheck and Sheet update; check the dev.to drafts status with Bhavya.
+  - Day 28: Week 4 report and Week 5 plan.
+- Waiting for Bhavya: directory profiles (Clutch, GoodFirms, DesignRush first), Bing Webmaster Tools, dev.to account, approval for page drafts (they add a services menu item), real URLs for 5 footer icons.
+
 ### 21 Dec 2026 16:05 IST (chat loop)
 - DONE Day 20: added a 4 question FAQ (plain text, no prices) to the older post /blog/what-does-a-website-redesign-involve. It targets "website redesign services" (difficulty 0 in the US, 720 searches in Australia). Build 65 pages OK, FAQ present in built HTML. Adds the FAQ section on that page and its FAQ schema.
 - Next: verify live and request indexing, then Day 21 weekly report and Week 4 plan; Day 11 traffic column.
