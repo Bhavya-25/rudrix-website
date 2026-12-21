@@ -69,6 +69,12 @@ export const blogPosts = [
       'Development then turns the approved design into a fast, responsive site, with a way for your team to edit content. Testing on real devices and browsers comes before launch.',
       'On launch day, redirects from old addresses to new ones protect your search visibility. After launch, watch enquiries and search performance for a few weeks and fix what needs fixing.',
     ],
+    faq: [
+      { q: 'What does a website redesign include?', a: 'A review of the current site, a plan for structure and messaging, visual design, development, testing on real devices, and a launch plan that protects the pages already bringing in traffic.' },
+      { q: 'Will a redesign hurt my search rankings?', a: 'It does not have to. Keeping the addresses of important pages, redirecting old addresses to new ones and checking titles and content before launch protects the visibility you already have.' },
+      { q: 'How long does a website redesign take?', a: 'It depends on the number of pages, how much content has to be rewritten and how many features are needed. A clear scope and quick feedback keep it on track.' },
+      { q: 'Should I redesign my website or build a new one?', a: 'If the structure and content mostly work and the look is the problem, a redesign is enough. If the platform limits what you need, a rebuild on a better foundation may make more sense.' },
+    ],
   },
   {
     slug: 'scope-an-mvp-without-wasting-budget',

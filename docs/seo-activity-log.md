@@ -50,6 +50,10 @@ Blog posts support the money keywords from the audit keyword map while the match
 
 ## Log
 
+### 21 Dec 2026 16:05 IST (chat loop)
+- DONE Day 20: added a 4 question FAQ (plain text, no prices) to the older post /blog/what-does-a-website-redesign-involve. It targets "website redesign services" (difficulty 0 in the US, 720 searches in Australia). Build 65 pages OK, FAQ present in built HTML. Adds the FAQ section on that page and its FAQ schema.
+- Next: verify live and request indexing, then Day 21 weekly report and Week 4 plan; Day 11 traffic column.
+
 ### 21 Dec 2026 15:55 IST (chat loop)
 - DONE Day 19: live backlinks rechecked. Behance still live (rel ugc), Dribbble still has no rudrix.co.in link. Total verified live: 1. Upwork and LinkedIn unchanged.
 - Keyword refresh (DataForSEO, volume + organic KD): added 13 rows to the Keywords tab. Best chances: India "mobile app development company" 14,800 searches KD 9; US "website design company" 12,100 KD 16; US "website redesign services" KD 0. UK and Australia volumes added, KD not checked yet.
