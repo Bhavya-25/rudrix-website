@@ -50,6 +50,11 @@ Blog posts support the money keywords from the audit keyword map while the match
 
 ## Log
 
+### 21 Dec 2026 16:20 IST (chat loop)
+- DONE Day 18: Rich Results Test. Homepage: 1 valid item (Organisation), 0 issues. CRM post after the schema fix: 3 valid items (Articles, Breadcrumbs, Organisation), 0 issues. Dedicated developers post was 3 valid with 3 non-critical warnings before the fix (now fixed for all posts, deploy dpl_FsHktw72Ww3BTVEagJrHNeBZ4Bw2 READY, commit 8124bfe).
+- Tracker Sheet revision 16: added Shopify cost and CRM blog rows to Keywords and Page backlinks tabs.
+- Next: Day 19, live backlinks check and keyword refresh (competitor traffic column).
+
 ### 21 Dec 2026 16:10 IST (chat loop)
 - DONE Day 18 (part 1): Rich Results Test on /blog/how-to-hire-dedicated-developers: 3 valid items (Articles, Breadcrumbs, Organisation), 0 errors. 3 non-critical warnings on Articles: datePublished had no time zone (counted as 2) and author had no url.
 - FIX (schema only, no visible UI): app/blog/[slug]/page.jsx now outputs datePublished with T09:00:00+05:30 and author url. Build 65 pages OK, checked in built HTML. Applies to all blog posts.
