@@ -50,6 +50,14 @@ Blog posts support the money keywords from the audit keyword map while the match
 
 ## Log
 
+### 21 Dec 2026 15:40 IST (chat loop)
+- DONE Day 16: blog "Custom CRM or off-the-shelf CRM: how to decide" (commit fd2ce7b). Build 63 pages OK. Vercel deploy dpl_HTh95GUmm3rwLuTkPBUR6J79uqEs READY. Live check passed (H1, 4 FAQs, Related service link). GSC: URL was not on Google, indexing requested (Indexing requested shown).
+- DONE (Bhavya's request 21 Dec): tracker Sheet has two new tabs. "Keywords": keywords by country (US, India, UK, Australia) with searches per month, difficulty, the Rudrix page and its status. "Page backlinks": each Rudrix page, its main keyword, verified live backlinks (only the homepage has 1, Behance) and the next link to try. Bhavya: keep saving keywords and live backlinks in the same sheet; use the competitor's top keywords.
+- Competitor data (DataForSEO, 21 Dec): The Mad Brains ranks for 57 US, 14 India, 35 UK, 1 Australia keywords; best US keyword is about 20 visits a month, so it is a small site. Its keywords come mostly from blog posts (UX audit, ecommerce design agency, Shopify, design as a service).
+- Bhavya said directory profiles can wait; backlink work now = per-page tracking and content that earns links (dev.to drafts), no sign-ups by Claude.
+- Note: git on the Mac leaves .lock files that cannot be deleted without permission; stale ones are renamed to .git/stale-*.
+- Next: Day 17, blog "What affects the cost of a Shopify store build" (no invented prices).
+
 ### 21 Dec 2026 15:20 IST (chat loop, restarted after a 5 day gap)
 - Note: the loop reminder for 16 Dec reached this chat only on 21 Dec, so no SEO work ran 17-21 Dec. Loop restarted now.
 - DONE Day 15: blog "How to hire dedicated developers: what to check first" (commit 7a0b8e8). Vercel deploy dpl_5PSmL6MNZSD3dFrDu31i9dYSfP5d READY. Live check passed (H1, 4 FAQs, Related service link /services/custom-software-development). GSC: URL is on Google, page indexed, 1 breadcrumb item valid.
