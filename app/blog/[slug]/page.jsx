@@ -30,7 +30,7 @@ export default async function BlogPost({ params }) {
   const service = post.service ? serviceBySlug(post.service) : null;
 
   const ld = [
-    { '@context': 'https://schema.org', '@type': 'BlogPosting', headline: post.title, description: post.excerpt, datePublished: post.date, image: abs(post.image), mainEntityOfPage: abs(`/blog/${slug}`), author: { '@type': 'Organization', name: 'Rudrix' }, publisher: { '@type': 'Organization', name: 'Rudrix', url: abs('/') } },
+    { '@context': 'https://schema.org', '@type': 'BlogPosting', headline: post.title, description: post.excerpt, datePublished: `${post.date}T09:00:00+05:30`, image: abs(post.image), mainEntityOfPage: abs(`/blog/${slug}`), author: { '@type': 'Organization', name: 'Rudrix', url: abs('/') }, publisher: { '@type': 'Organization', name: 'Rudrix', url: abs('/') } },
     breadcrumb([{ name: 'Home', path: '/' }, { name: 'Blog', path: '/blog' }, { name: post.title, path: `/blog/${slug}` }]),
     ...(post.faq ? [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: post.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }] : []),
   ];

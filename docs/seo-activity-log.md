@@ -50,6 +50,11 @@ Blog posts support the money keywords from the audit keyword map while the match
 
 ## Log
 
+### 21 Dec 2026 16:10 IST (chat loop)
+- DONE Day 18 (part 1): Rich Results Test on /blog/how-to-hire-dedicated-developers: 3 valid items (Articles, Breadcrumbs, Organisation), 0 errors. 3 non-critical warnings on Articles: datePublished had no time zone (counted as 2) and author had no url.
+- FIX (schema only, no visible UI): app/blog/[slug]/page.jsx now outputs datePublished with T09:00:00+05:30 and author url. Build 65 pages OK, checked in built HTML. Applies to all blog posts.
+- Next: re-test after deploy, then CRM post and homepage.
+
 ### 21 Dec 2026 15:55 IST (chat loop)
 - DONE Day 17: blog "What affects the cost of a Shopify store build" (commit 3dc8633, service ecommerce-development, no prices). Build 65 pages OK. Vercel deploy dpl_9rzcEztXyJyKCy6AoiVt1DYKHWaa READY. Live check passed (H1, 4 FAQs, Related service link, image loads). GSC: URL was not on Google, indexing requested.
 - Next: Day 18, Rich Results Test on 2 new blog posts and the homepage.
