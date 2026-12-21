@@ -50,6 +50,10 @@ Blog posts support the money keywords from the audit keyword map while the match
 
 ## Log
 
+### 21 Dec 2026 15:55 IST (chat loop)
+- DONE Day 17: blog "What affects the cost of a Shopify store build" (commit 3dc8633, service ecommerce-development, no prices). Build 65 pages OK. Vercel deploy dpl_9rzcEztXyJyKCy6AoiVt1DYKHWaa READY. Live check passed (H1, 4 FAQs, Related service link, image loads). GSC: URL was not on Google, indexing requested.
+- Next: Day 18, Rich Results Test on 2 new blog posts and the homepage.
+
 ### 21 Dec 2026 15:40 IST (chat loop)
 - DONE Day 16: blog "Custom CRM or off-the-shelf CRM: how to decide" (commit fd2ce7b). Build 63 pages OK. Vercel deploy dpl_HTh95GUmm3rwLuTkPBUR6J79uqEs READY. Live check passed (H1, 4 FAQs, Related service link). GSC: URL was not on Google, indexing requested (Indexing requested shown).
 - DONE (Bhavya's request 21 Dec): tracker Sheet has two new tabs. "Keywords": keywords by country (US, India, UK, Australia) with searches per month, difficulty, the Rudrix page and its status. "Page backlinks": each Rudrix page, its main keyword, verified live backlinks (only the homepage has 1, Behance) and the next link to try. Bhavya: keep saving keywords and live backlinks in the same sheet; use the competitor's top keywords.
