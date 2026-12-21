@@ -50,6 +50,12 @@ Blog posts support the money keywords from the audit keyword map while the match
 
 ## Log
 
+### 21 Dec 2026 15:55 IST (chat loop)
+- DONE Day 19: live backlinks rechecked. Behance still live (rel ugc), Dribbble still has no rudrix.co.in link. Total verified live: 1. Upwork and LinkedIn unchanged.
+- Keyword refresh (DataForSEO, volume + organic KD): added 13 rows to the Keywords tab. Best chances: India "mobile app development company" 14,800 searches KD 9; US "website design company" 12,100 KD 16; US "website redesign services" KD 0. UK and Australia volumes added, KD not checked yet.
+- Tracker Sheet revision 17.
+- Next: Day 20 (add an FAQ to an older blog post, SEO-level), then Day 21 weekly report and Week 4 plan.
+
 ### 21 Dec 2026 16:20 IST (chat loop)
 - DONE Day 18: Rich Results Test. Homepage: 1 valid item (Organisation), 0 issues. CRM post after the schema fix: 3 valid items (Articles, Breadcrumbs, Organisation), 0 issues. Dedicated developers post was 3 valid with 3 non-critical warnings before the fix (now fixed for all posts, deploy dpl_FsHktw72Ww3BTVEagJrHNeBZ4Bw2 READY, commit 8124bfe).
 - Tracker Sheet revision 16: added Shopify cost and CRM blog rows to Keywords and Page backlinks tabs.
